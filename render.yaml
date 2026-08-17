@@ -9,12 +9,6 @@ services:
     envVars:
       - key: NODE_VERSION
         value: 20.11.0
-      - key: DATA_DIR
-        value: /var/data
-    disk:
-      name: malama-watch-data
-      mountPath: /var/data
-      sizeGB: 1
 
   - type: web
     name: hawaii-invasive-tracker-web
