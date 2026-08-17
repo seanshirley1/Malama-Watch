@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #f4f1e6;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+a {
+  color: #0e7490;
+}
+
+/* Leaflet popup content styling */
+.leaflet-popup-content {
+  margin: 10px 12px;
+}
+
+.popup-card strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.popup-card em {
+  display: block;
+  color: #64748b;
+  font-size: 0.8rem;
+  margin-bottom: 4px;
+}
+
+.popup-card img {
+  width: 100%;
+  max-width: 220px;
+  border-radius: 6px;
+  margin: 6px 0;
+  display: block;
+}
+
+.popup-card p {
+  margin: 4px 0;
+  font-size: 0.85rem;
+}
+
+.popup-card .meta {
+  color: #64748b;
+  font-size: 0.78rem;
+}
